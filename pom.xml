@@ -12,6 +12,7 @@
 	<groupId>com.example</groupId>
 	<artifactId>persons-test</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<packaging>war</packaging>
 	<name>persons-test</name>
 	<description>Test project for persons</description>
 	
@@ -47,6 +48,13 @@
 			<groupId>org.postgresql</groupId>
 			<artifactId>postgresql</artifactId>
 			<scope>runtime</scope>
+		</dependency>
+
+		<!-- Tomcat for WAR deployment (provided by server) -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-tomcat</artifactId>
+			<scope>provided</scope>
 		</dependency>
 
 		<!-- Testing -->
